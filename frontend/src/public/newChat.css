@@ -1,0 +1,43 @@
+.new-chat-form-container {
+    width: fit-content; 
+    min-width: 350px;     
+    max-width: 90%;       
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 12px;
+    font-family: Arial, sans-serif;
+}
+.new-chat-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.new-chat-form input[type="text"],
+.new-chat-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+.new-chat-form input[type="text"]:focus,
+.new-chat-form textarea:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+.add-chat-btn {
+    padding: 12px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    cursor: pointer;
+}
+.add-chat-btn:hover {
+    background-color: #0056b3;
+}

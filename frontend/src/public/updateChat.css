@@ -1,0 +1,36 @@
+.update-chat-form-container { 
+    min-width: 350px;          
+    max-width: 90%;            
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 12px;
+    font-family: Arial, sans-serif;
+}
+.update-chat-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.update-chat-form input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1em;
+    box-sizing: border-box; 
+}
+.update-chat-form input[type="text"]:focus {
+    outline: none;
+    border-color: #28a745;
+    box-shadow: 0 0 5px rgba(40, 167, 69, 0.5);
+}
+.update-chat-btn {
+    padding: 12px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    cursor: pointer;
+}

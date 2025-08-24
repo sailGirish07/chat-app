@@ -1,0 +1,78 @@
+body {
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.chat-container {
+    width: 800px;            
+    height: 600px;             
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 12px;
+    display: flex;             
+    flex-direction: column;    
+}
+.chat-heading {
+    text-align: center;
+    color: #333;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+.new-chat-btn {
+    display: block;
+    width: 150px;
+    margin: 0 auto 30px;
+    padding: 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    text-align: center;
+}
+.new-chat-btn:hover {
+    background-color: #0056b3;
+}
+.chat-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    overflow-y: auto;          
+    flex-grow: 1;             
+}
+.chat-item {
+    background-color: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+.chat-item b {
+    color: #555;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+    display: block;
+}
+.chat-item p {
+    margin: 5px 0;
+    color: #777;
+}
+.chat-actions button {
+    padding: 8px 12px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9em;
+    color: #fff;
+}
+.update-btn {
+    background-color: #28a745;
+}
+.delete-btn {
+    background-color: #dc3545;
+}
+
