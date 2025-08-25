@@ -1,50 +1,27 @@
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
-import Chat from "./components/Chat";
-import NewChat from "./components/NewChat";
-import UpdateChat from "./components/UpdateChat";
-import Signup from "./components/Signup";
-import Login from "./components/Login";
-import PrivateRoute from "./PrivateRoute";
-import ForgotPassword from "./components/ForgotPassword";
+// // src/api.js
+// import axios from "axios";
 
-import './App.css';
+// const api = axios.create({
+//   baseURL: "http://localhost:8080", // backend server
+//   withCredentials: true,            // needed if using cookies/sessions
+// });
 
-export default function App() {
-  return (
-    <BrowserRouter>
-      <Routes>
-        <Route path="/signup" element={<Signup />} />
-        <Route path="/login" element={<Login />} />
+// export default api;
 
-        <Route
-          path="/chats"
-          element={
-            <PrivateRoute>
-              <Chat />
-            </PrivateRoute>
-          }
-        />
-        <Route
-          path="/newchat"
-          element={
-            <PrivateRoute>
-              <NewChat />
-            </PrivateRoute>
-          }
-        />
-        <Route
-          path="/update/:id"
-          element={
-            <PrivateRoute>
-              <UpdateChat />
-            </PrivateRoute>
-          }
-        />
-        <Route path="/forgot-password" element={<ForgotPassword />} />
+// src/api.js
+import axios from "axios";
 
-        <Route path="/" element={<Navigate to="/login" />} />
-        <Route path="*" element={<h2>404 Not Found</h2>} />
-      </Routes>
-    </BrowserRouter>
-  );
-}
+const api = axios.create({
+  baseURL: "http://localhost:8080",
+});
+
+// Attach token automatically
+api.interceptors.request.use((config) => {
+  const token = localStorage.getItem("token");
+  if (token) {
+    config.headers.Authorization = `Bearer ${token}`;
+  }
+  return config;
+});
+
+export default api;
